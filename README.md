@@ -116,7 +116,7 @@ Built an artificial neural network for a car sales prediction task.
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [Bhavesh Kumar](https://www.linkedin.com/in/bhavesh-kumar-854b12315)
-- **GitHub:** [bhaveshyadav111](https://github.com/bhaveshyadav111)
+- **GitHub:** [bhaveshyadav111](https://github.com/Bhavesh11110)
 - **Email:** [bhaveshydv540@gmail.com](mailto:bhaveshydv540@gmail.com)
 
 Open to collaborating on machine learning, deep learning, and applied AI projects.
